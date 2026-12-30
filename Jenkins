@@ -4,3 +4,11 @@ this is test file for jenkins
 
 var/lib/jenkins/secrets/initialAdminPassword
 1cebdcfc5dba40d0b951e024f356cf0b
+
+
+
+
+sudo systemctl status jenkins
+
+
+sudo ls -la /var/lib/jenkins/workspace/Portfolio
